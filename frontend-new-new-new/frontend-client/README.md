@@ -12,7 +12,26 @@ This is the primary StackMind UI (see the repository root [README.md](../../READ
 
 ## Run locally
 
+<<<<<<< HEAD
 From the repository root:
+=======
+## Run with Docker (recommended — no Python needed)
+
+From this folder:
+
+~~~bash
+docker compose up -d
+~~~
+
+Open http://localhost:5500 (change the host port in `docker-compose.yml`).
+
+Stop it with `docker compose down`. To rebuild after editing the files, add
+`--build`: `docker compose up -d --build`.
+
+## Run locally without Docker
+
+Any static file server works, e.g.:
+>>>>>>> 24e4174 (changed the port for the frontend docker container to 5500)
 
 ~~~powershell
 cd frontend-new-new-new\frontend-client

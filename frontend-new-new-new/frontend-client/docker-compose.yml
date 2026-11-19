@@ -1,0 +1,9 @@
+# Run the frontend:  docker compose up -d
+# Then open:         http://localhost:5500
+services:
+  frontend:
+    build: .
+    image: stackmind-frontend
+    ports:
+      - "5500:80"
+    restart: unless-stopped
